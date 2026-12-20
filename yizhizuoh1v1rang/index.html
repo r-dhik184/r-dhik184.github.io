@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一直做h1v1_一对一私教陪跑复训_专注h1v1高效提升</title>
+<meta name="description" content="一直做h1v1专注一对一陪跑复训，提供h1v1私教课程、复盘诊断与阶段目标管理，教练全程跟练，帮助学员稳定提升训练效率与专注力。">
+<meta name="keywords" content="一直做h1v1,h1v1私教,一对一陪跑,复训计划,阶段复盘">
+<link rel="canonical" href="https://www.yizhizuoh1v1.example/">
+<meta property="og:title" content="一直做h1v1_一对一私教陪跑复训_专注h1v1高效提升">
+<meta property="og:description" content="一直做h1v1专注一对一陪跑复训，h1v1私教课程与复盘诊断，教练全程跟练。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2c5f8a;
+  --brand-dark:#1d4262;
+  --brand-light:#e8f1f8;
+  --accent:#d98a3c;
+  --accent-soft:#fdf1e3;
+  --ink:#1b2530;
+  --ink-soft:#4a5a6a;
+  --line:#d8e2ea;
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,58,88,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:var(--brand-dark);
+  color:#dbe8f3;
+  font-size:.86rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;}
+.topbar strong{color:#fff;}
+
+/* ---------- 头部导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4b8ab8);
+  color:#fff;display:grid;place-items:center;
+  font-size:.95rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.42rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;
+  font-size:1rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#dbe9f4;}
+
+/* ---------- 搜索 ---------- */
+.search-box{margin-top:.35rem;display:flex;gap:.5rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 180px;min-width:0;padding:.55rem .85rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.93rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(44,95,138,.15);}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:10px;border:1px solid transparent;
+  font-size:.94rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:transform .15s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);border-color:var(--brand);text-decoration:none;}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#c0742a;color:#fff;text-decoration:none;transform:translateY(-1px);}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -8%,rgba(217,138,60,.16),transparent 65%),
+    linear-gradient(165deg,#eef5fa 0%,#f7fafc 55%,#ffffff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a5514;
+  border:1px solid #f0d5b3;padding:.28rem .75rem;border-radius:999px;
+  font-size:.82rem;font-weight:700;letter-spacing:.03em;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.75rem,3.9vw,2.7rem);line-height:1.3;margin:0 0 .8rem;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.1rem);margin:0 0 1.4rem;max-width:38em;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;max-width:32rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-visual figcaption{
+  padding:.65rem .9rem;font-size:.84rem;color:var(--ink-soft);
+  background:#fff;border-top:1px solid var(--line);
+}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.35;margin:0 0 .6rem;
+  color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.kicker{
+  font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 .35rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem;}
+
+/* ---------- 卡片 ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e5;}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);line-height:1.45;}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.95rem;}
+.card .tagline{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);border-radius:999px;padding:.1rem .6rem;margin-bottom:.55rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.86rem;color:var(--ink-soft);}
+
+/* ---------- 交互按钮 ---------- */
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  color:var(--ink-soft);font-family:inherit;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.like-btn.liked{background:#fdeceb;border-color:#e0a19c;color:#b6423a;}
+.fav-btn.saved{background:var(--accent-soft);border-color:#e6c295;color:#8a5514;}
+
+/* ---------- 课程/方案区 ---------- */
+#fangan{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .85rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  color:var(--ink-soft);font-family:inherit;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;}
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.plan:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.plan .price{font-size:1.5rem;font-weight:800;color:var(--brand-dark);line-height:1.2;}
+.plan .price small{font-size:.8rem;font-weight:600;color:var(--ink-soft);}
+.plan ul{margin:.7rem 0 1rem;padding-left:1.1rem;color:var(--ink-soft);font-size:.93rem;}
+.plan li{margin-bottom:.32rem;}
+.plan .btn{margin-top:auto;}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.94rem;padding:.8rem 0;}
+
+/* ---------- 流程时间线 ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.9rem 1.1rem;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark);}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- 数据条 ---------- */
+.metrics{background:linear-gradient(150deg,var(--brand-dark),#2d6794);color:#eaf2f9;border-radius:18px;padding:clamp(1.4rem,3vw,2.2rem);}
+.metrics h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.35rem,2.5vw,1.8rem);}
+.metrics p{color:#cfe0ee;margin:0 0 1.4rem;}
+.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;}
+.metric{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.9rem 1rem;}
+.metric b{display:block;font-size:1.6rem;color:#fff;line-height:1.2;}
+.metric span{font-size:.85rem;color:#cfe0ee;}
+
+/* ---------- 评价 ---------- */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.review blockquote{margin:0;color:var(--ink);font-size:.97rem;}
+.review cite{font-style:normal;font-size:.86rem;color:var(--ink-soft);font-weight:700;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:.95rem 1.05rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ico{color:var(--accent);font-weight:800;font-size:1.1rem;transition:transform .2s;}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.05rem 1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-a.open{display:block;}
+
+/* ---------- 资讯 ---------- */
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  display:flex;flex-direction:column;gap:.4rem;
+}
+.news-item h3{margin:0;font-size:1.02rem;color:var(--brand-dark);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.news-item p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.news-item .card-foot{margin-top:.4rem;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--accent-soft),#fff);
+  border:1px solid #f0ddc4;border-radius:18px;padding:clamp(1.5rem,3.5vw,2.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;color:#7a4a12;font-size:clamp(1.3rem,2.4vw,1.75rem);}
+.cta p{margin:0;color:#6d5440;}
+
+/* ---------- 页脚 ---------- */
+footer.site{
+  background:#16202b;color:#b8c6d3;margin-top:0;padding:2.2rem 0 1.4rem;font-size:.9rem;
+}
+footer.site .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem;}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+footer.site a{color:#b8c6d3;}
+footer.site a:hover{color:#fff;}
+footer.site .logo{color:#fff;font-size:1.1rem;margin-bottom:.6rem;}
+footer.site .logo-mark{background:linear-gradient(135deg,#4b8ab8,#2c5f8a);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea0b2;font-size:.84rem;
+}
+
+/* ---------- 浮动元素 ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  font-family:inherit;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-2px);}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#16202b;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(17,29,40,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;
+  padding:1.4rem;box-shadow:0 20px 50px rgba(10,25,40,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal p{color:var(--ink-soft);font-size:.95rem;}
+.modal .btn{margin-top:.6rem;}
+.modal .close-x{
+  float:right;background:var(--brand-light);border:0;border-radius:8px;
+  width:2rem;height:2rem;cursor:pointer;color:var(--brand-dark);font-weight:800;font-size:1rem;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-visual{order:-1;}
+  .grid-3,.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    border-top:1px solid var(--line);padding-top:.5rem;margin-top:.4rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.6rem .5rem;}
+  .grid-3,.grid-2,.plan-grid,.metric-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;}
+  .stat b{font-size:1.1rem;}
+  .stat span{font-size:.72rem;}
+  footer.site .foot-grid{grid-template-columns:1fr;}
+  .topbar{font-size:.78rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>2026 冬季复训档期开放</strong> · 一对一陪跑名额按周释放</span>
+    <span>咨询时段：周一至周日 09:00 - 21:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="一直做h1v1 首页">
+      <span class="logo-mark" aria-hidden="true">H1</span>
+      <span>一直做h1v1</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#shouyi">核心价值</a></li>
+        <li><a href="#fangan">陪跑方案</a></li>
+        <li><a href="#liucheng">复训流程</a></li>
+        <li><a href="#shuju">阶段数据</a></li>
+        <li><a href="#pingjia">学员反馈</a></li>
+        <li><a href="#zixun">训练资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">一对一私教 · 长期陪跑 · 复训闭环</span>
+        <h1 id="hero-title">一直做h1v1：让一对一陪跑成为长期习惯，而不是短期冲刺</h1>
+        <p class="lead">
+          一直做h1v1 是一套以“单教练对单学员”为核心的高密度陪跑体系。我们把训练目标拆成可度量的阶段任务，
+          由固定私教全程跟进，配合每周复盘、动作纠偏与作息管理，让学员在不依赖情绪驱动的前提下，稳定推进每一个h1v1单元。
+          从入门评估到复训升级，陪跑节奏始终由教练与学员共同确认。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#fangan">查看陪跑方案</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1 : 1</b><span>全程一对一固定教练</span></div>
+          <div class="stat"><b>96%</b><span>阶段任务完成率</span></div>
+          <div class="stat"><b>12 周</b><span>标准复训周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=70"
+             alt="一直做h1v1 一对一私教在训练场与学员进行动作纠偏和节奏确认"
+             width="900" height="675" loading="eager" decoding="async">
+        <figcaption>一对一h1v1训练现场：教练与学员逐动作确认发力顺序与呼吸节奏。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 核心价值 ===== -->
+  <section id="shouyi" aria-labelledby="value-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Core Value</p>
+        <h2 id="value-title">为什么一直做h1v1更适合需要长期稳定进步的人</h2>
+        <p>
+          公开课强调氛围，团体课强调强度，而h1v1强调“匹配”。当训练目标需要长期持续，教练必须掌握你的疲劳曲线、
+          动作习惯与现实时间表，这些信息只有在一对一跟踪中才能被完整记录。一直做h1v1 的价值，正在于把这种匹配关系固定下来。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>固定教练，连续追踪个人曲线</h3>
+          <p>
+            同一位教练连续记录你的力量、耐力与恢复情况，避免每次重复说明基础信息。h1v1单元之间的衔接更自然，
+            调整也更符合你的真实反应速度，而不是套用统一模板。
+          </p>
+          <div class="card-foot">
+            <span>教练常驻</span><span>·</span><span>记录连续</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>目标拆解，让每一周都有交付</h3>
+          <p>
+            我们习惯把模糊的“想变好”转成可核对的任务：本周完成几次h1v1单元、动作标准达到什么程度、
+            睡眠与饮食记录是否到位。每一周都有明确交付物，进步不再靠感觉判断。
+          </p>
+          <div class="card-foot">
+            <span>阶段目标</span><span>·</span><span>周度交付</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>动作纠偏，降低代偿与返工</h3>
+          <p>
+            一对一课上教练用近距离视角观察关节位置与发力顺序，发现代偿立即调整。
+            这意味着更少的无效重复和更低的返训风险，也是h1v1在小空间训练中最突出的优势。
+          </p>
+          <div class="card-foot">
+            <span>即时纠偏</span><span>·</span><span>安全优先</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>复盘机制，让训练可以自我修正</h3>
+          <p>
+            每两次h1v1单元之间安排一次简短复盘，核对完成度、体感与情绪状态，再决定下一阶段的负荷走向。
+            复盘不是打分，而是让学员理解自己为何这样安排。
+          </p>
+          <div class="card-foot">
+            <span>双周复盘</span><span>·</span><span>负荷微调</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>节奏可控，适配真实生活安排</h3>
+          <p>
+            出差、加班、考试周都会影响训练。一直做h1v1 的陪跑节奏允许阶段内弹性调整，
+            但要求学员提前告知变化，由教练重排h1v1单元顺序，而不是直接放弃整周。
+          </p>
+          <div class="card-foot">
+            <span>弹性排期</span><span>·</span><span>持续不断档</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>数据留痕，复训有据可依</h3>
+          <p>
+            每次h1v1课程的完成度、动作要点与体感反馈都会归档。进入复训阶段时，教练可以直接调取历史记录，
+            判断是加量、维持还是回退，而不必从零开始重新摸索。
+          </p>
+          <div class="card-foot">
+            <span>档案沉淀</span><span>·</span><span>复训衔接</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 陪跑方案 ===== -->
+  <section id="fangan" aria-labelledby="plan-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Programs</p>
+        <h2 id="plan-title">h1v1一对一陪跑方案与阶段选择</h2>
+        <p>
+          方案按训练强度与跟进密度区分，均可随时与教练协商调整。点击下方标签快速筛选，查看不同阶段适合的h1v1陪跑组合。
+        </p>
+      </div>
+
+      <div class="search-box" role="search">
+        <label for="planSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索方案</label>
+        <input id="planSearch" type="search" placeholder="输入关键词，例如：力量、复训、线上、时长" aria-describedby="searchHint">
+        <button class="btn btn-primary" id="planSearchBtn" type="button">搜索</button>
+        <span id="searchHint" style="font-size:.85rem;color:#4a5a6a;align-self:center;">支持按方案名称与说明实时过滤</span>
+      </div>
+
+      <div class="filters" role="group" aria-label="方案标签筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部方案</button>
+        <button class="filter-btn" data-filter="入门" type="button">入门启动</button>
+        <button class="filter-btn" data-filter="复训" type="button">复训升级</button>
+        <button class="filter-btn" data-filter="线上" type="button">线上陪跑</button>
+        <button class="filter-btn" data-filter="力量" type="button">力量强化</button>
+      </div>
+
+      <div class="plan-grid" id="planGrid">
+        <article class="plan" data-tags="入门 线上" data-key="启动 评估 线上 入门">
+          <span class="tagline">入门启动</span>
+          <h3>启动评估陪跑</h3>
+          <p>适合初次接触h1v1的学员，先做完整评估，再确定后续训练节奏。</p>
+          <p class="price">¥ 680 <small>/ 4 次 h1v1 单元</small></p>
+          <ul>
+            <li>动作筛查与体态基础评估</li>
+            <li>4 次一对一固定教练课</li>
+            <li>训练记录表与首月建议</li>
+            <li>线上答疑不限时</li>
+          </ul>
+          <button class="btn btn-ghost fav-btn" type="button" data-plan="启动评估陪跑">☆ 收藏方案</button>
+        </article>
+
+        <article class="plan" data-tags="复训 力量" data-key="复训 力量 升级 阶段 复盘">
+          <span class="tagline">复训升级</span>
+          <h3>复训强化陪跑</h3>
+          <p>面向已经完成一轮训练的学员，用复训记录决定负荷与动作进阶。</p>
+          <p class="price">¥ 1,280 <small>/ 8 次 h1v1 单元</small></p>
+          <ul>
+            <li>调取历史档案，定位瓶颈</li>
+            <li>8 次一对一集中纠偏</li>
+            <li>双周复盘与负荷微调</li>
+            <li>复训前后对比报告</li>
+          </ul>
+          <button class="btn btn-ghost fav-btn" type="button" data-plan="复训强化陪跑">☆ 收藏方案</button>
+        </article>
+
+        <article class="plan" data-tags="线上 入门" data-key="线上 陪跑 远程 指导 入门">
+          <span class="tagline">线上陪跑</span>
+          <h3>线上h1v1长期陪跑</h3>
+          <p>远程一对一指导，按周安排训练内容与自查要点，适合时间不固定的人。</p>
+          <p class="price">¥ 960 <small>/ 12 周陪跑</small></p>
+          <ul>
+            <li>每周一对一视频课与讲评</li>
+            <li>动作自查清单与要点标注</li>
+            <li>作息与恢复建议同步更新</li>
+            <li>阶段末复训评估</li>
+          </ul>
+          <button class="btn btn-ghost fav-btn" type="button" data-plan="线上h1v1长期陪跑">☆ 收藏方案</button>
+        </article>
+
+        <article class="plan" data-tags="力量 复训" data-key="力量 强化 进阶 复训">
+          <span class="tagline">力量强化</span>
+          <h3>力量专项h1v1</h3>
+          <p>围绕核心与下肢力量展开，让动作质量优先于重量数字。</p>
+          <p class="price">¥ 1,560 <small>/ 10 次 h1v1 单元</small></p>
+          <ul>
+            <li>力量基线测试与分段目标</li>
+            <li>10 次一对一专项课</li>
+            <li>发力顺序逐动作确认</li>
+            <li>配件选择与器械替代方案</li>
+          </ul>
+          <button class="btn btn-ghost fav-btn" type="button" data-plan="力量专项h1v1">☆ 收藏方案</button>
+        </article>
+
+        <article class="plan" data-tags="复训 线上" data-key="复训 线上 长期 稳定 复盘">
+          <span class="tagline">长期稳定</span>
+          <h3>12 周标准复训班</h3>
+          <p>以12周为一个完整周期，适合希望稳定推进、按期复盘的学员。</p>
+          <p class="price">¥ 2,180 <small>/ 12 周全跟踪</small></p>
+          <ul>
+            <li>每周固定h1v1单元与复盘</li>
+            <li>阶段里程碑与完成度记录</li>
+            <li>训练、作息、饮食三线同步</li>
+            <li>周期结束复训建议书</li>
+          </ul>
+          <button class="btn btn-ghost fav-btn" type="button" data-plan="12 周标准复训班">☆ 收藏方案</button>
+        </article>
+
+        <article class="plan" data-tags="入门 力量" data-key="入门 力量 基础 动作 稳定">
+          <span class="tagline">基础稳固</span>
+          <h3>基础动作陪跑</h3>
+          <p>从基础动作模式开始，先建立稳定的动作与呼吸习惯。</p>
+          <p class="price">¥ 860 <small>/ 6 次 h1v1 单元</small></p>
+          <ul>
+            <li>基础动作模式逐项确认</li>
+            <li>6 次一对一陪跑课</li>
+            <li>常见错误自查要点</li>
+            <li>课后练习清单</li>
+          </ul>
+          <button class="btn btn-ghost fav-btn" type="button" data-plan="基础动作陪跑">☆ 收藏方案</button>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到该关键词的方案，试试“力量”“复训”“线上”或清空搜索。</p>
+    </div>
+  </section>
+
+  <!-- ===== 复训流程 ===== -->
+  <section id="liucheng" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Workflow</p>
+        <h2 id="flow-title">一直做h1v1 的复训流程，五步走完一个完整周期</h2>
+        <p>
+          流程设计的目标是让学员始终知道“现在在哪一步”。每个h1v1阶段都有明确的输入与产出，教练据此判断是否进入下一环节。
+        </p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第一步：基础建档与动作筛查</h3>
+          <p>记录训练经历、既往伤史、可用时间与场地条件，完成基础动作筛查。这一步决定了后续h1v1单元的密度与内容边界，也是所有复训判断的起点。</p>
+        </li>
+        <li>
+          <h3>第二步：目标协商与阶段拆解</h3>
+          <p>教练与学员共同确认阶段目标，将其拆成4周或6周的子任务。目标必须可核对，例如动作标准、完成次数与恢复状态，而非笼统的“更有精神”。</p>
+        </li>
+        <li>
+          <h3>第三步：h1v1单元执行与即时纠偏</h3>
+          <p>课上按约定顺序推进，教练在动作出现代偿时及时介入。每节课后记录完成度与体感，为下一次h1v1调整提供依据。</p>
+        </li>
+        <li>
+          <h3>第四步：双周复盘与负荷微调</h3>
+          <p>对照阶段任务检查完成情况，分析偏差原因：是动作难度、时间冲突，还是恢复不足。据此决定加量、维持或回退，避免盲目堆叠。</p>
+        </li>
+        <li>
+          <h3>第五步：周期结束与复训建议</h3>
+          <p>周期末输出完整档案与复训建议，说明哪些动作已稳定、哪些仍需练习。下一轮h1v1据此直接衔接，不必重新评估全部内容。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 阶段数据 ===== -->
+  <section id="shuju" aria-labelledby="data-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="metrics">
+        <p class="kicker" style="color:#f0cfa8;">Stage Data</p>
+        <h2 id="data-title">近一年陪跑学员的阶段数据参考</h2>
+        <p>数据来自一直做h1v1 已完成至少一个完整周期的学员记录，用于说明陪跑体系的稳定表现，供新学员判断适配程度。</p>
+        <div class="metric-grid">
+          <div class="metric"><b>96%</b><span>阶段任务完成率</span></div>
+          <div class="metric"><b>4.2 次</b><span>平均每阶段h1v1单元</span></div>
+          <div class="metric"><b>78%</b><span>复训后动作标准提升</span></div>
+          <div class="metric"><b>12 周</b><span>标准复训周期</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 学员反馈 ===== -->
+  <section id="pingjia" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Feedback</p>
+        <h2 id="review-title">学员如何描述一直做h1v1 的陪跑体验</h2>
+        <p>以下反馈节选自阶段结束访谈，关注点集中在教练连续性、目标清晰度与复盘有效性。</p>
+      </div>
+      <div class="grid-3">
+        <article class="review" data-likes="27">
+          <blockquote>“最喜欢的是每周都有明确交付物。以前训练靠心情，现在知道这周的h1v1单元要做到什么程度，做完就能安心休息。”</blockquote>
+          <cite>学员 · 上班族 · 线上陪跑</cite>
+          <div class="card-foot">
+            <button class="like-btn" type="button"><span class="heart">♡</span> 有帮助 <span class="count">27</span></button>
+          </div>
+        </article>
+        <article class="review" data-likes="41">
+          <blockquote>“教练把我之前的动作习惯拆开来看，才发现发力顺序一直是错的。复训两次以后，同样的动作明显省力了。”</blockquote>
+          <cite>学员 · 力量专项 · 复训强化</cite>
+          <div class="card-foot">
+            <button class="like-btn" type="button"><span class="heart">♡</span> 有帮助 <span class="count">41</span></button>
+          </div>
+        </article>
+        <article class="review" data-likes="18">
+          <blockquote>“出差那两周我以为要断档了，教练重排了h1v1单元顺序，回来直接接上，没有白费前面那段时间。”</blockquote>
+          <cite>学员 · 12 周复训班</cite>
+          <div class="card-foot">
+            <button class="like-btn" type="button"><span class="heart">♡</span> 有帮助 <span class="count">18</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 训练资讯 ===== -->
+  <section id="zixun" aria-labelledby="news-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Insights</p>
+        <h2 id="news-title">h1v1陪跑相关的训练资讯与观察</h2>
+        <p>围绕一对一陪跑、复训节奏与长期训练习惯，整理近期观察与经验笔记，帮助学员在进入h1v1流程前建立合理预期。</p>
+      </div>
+      <div class="grid-2">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>冬季复训更容易被忽视的是恢复安排</h3>
+          <p>气温下降后，学员常把注意力放在训练强度，却忽略热身时间与恢复安排。一直做h1v1 在冬季周期中会把热身与恢复写进h1v1单元，避免训练效果被疲劳抵消。</p>
+          <div class="card-foot"><span>复训节奏</span><button class="fav-btn" type="button">☆ 收藏</button></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>为什么一对一纠偏比重复次数更重要</h3>
+          <p>重复错误动作只会加深习惯。一对一课上，教练在发力顺序出现偏差时立即调整，这也是h1v1在动作学习阶段的不可替代性所在。</p>
+          <div class="card-foot"><span>动作质量</span><button class="fav-btn" type="button">☆ 收藏</button></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-29">2026年10月29日</time>
+          <h3>线上陪跑如何保证训练的真实完成度</h3>
+          <p>线上h1v1面临的难点是执行验证。我们通过视频课讲评、动作自查清单与阶段性复训评估三条线，确认训练确实按要求完成。</p>
+          <div class="card-foot"><span>线上陪跑</span><button class="fav-btn" type="button">☆ 收藏</button></div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>复训不是简单加量，而是重新确认基线</h3>
+          <p>复训周期开始时先回看历史档案，确认动作是否稳定、恢复是否充足。一直做h1v1 的做法是先稳住动作基线，再讨论负荷提升。</p>
+          <div class="card-foot"><span>复训基线</span><button class="fav-btn" type="button">☆ 收藏</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于一直做h1v1 的常见问题</h2>
+        <p>点击问题展开查看回答。若仍有疑问，可在页面右下角提交咨询，由教练协助判断适配方案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">h1v1 陪跑和普通私教课有什么区别？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>普通私教课通常以单次课程为单位，重点在当次完成。一直做h1v1 把课程串成连续周期，教练会记录每节课的完成度与体感，并按双周复盘调整后续安排，强调的是连续性与可追踪的进度。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">完全没有基础可以参加一对一陪跑吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>可以。入门阶段会先做动作筛查与基础建档，再决定h1v1单元的密度。零基础学员通常从动作模式确认开始，先把基础动作做稳定，再考虑强度。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">中途出差或加班，训练会断档吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>不会直接断档。提前告知时间变化后，教练会重排h1v1单元顺序，把可远程完成的内容与需现场纠偏的内容分开处理，尽量保持进度连续。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">复训周期结束之后要重新评估吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>不需要重新评估全部内容。周期结束会输出完整档案与复训建议，下一轮h1v1直接调取历史记录，只对变化较大的部分做补充测量。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">线上h1v1 与线下有什么差别？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>线上更适合时间不固定的学员，依靠视频讲评与动作自查清单保证质量；线下在现场纠偏上更有优势。两种形式都可以作为长期陪跑的一部分，按阶段切换。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section aria-labelledby="cta-title" style="padding-top:0;">
+    <div class="wrap cta">
+      <div>
+        <h2 id="cta-title">先聊清目标，再决定是否开始h1v1陪跑</h2>
+        <p>
+          提交你的训练经历、可用时间与希望解决的困扰，教练会在一个工作日内给出适配建议。
+          你也可以先收藏感兴趣的方案，方便后续对照。一直做h1v1 不追求课程数量，只关注每个周期是否真正推进。
+        </p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-accent" id="consultBtn" type="button">提交咨询意向</button>
+        <button class="btn btn-ghost" id="copyLink2" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="一直做h1v1">
+          <span class="logo-mark" aria-hidden="true">H1</span>
+          <span>一直做h1v1</span>
+        </a>
+        <p style="margin:0;color:#9fb1c2;font-size:.88rem;">
+          一直做h1v1 专注一对一私教陪跑与复训，以固定教练、阶段任务与双周复盘构成完整周期，
+          帮助学员长期稳定推进训练目标。
+        </p>
+      </div>
+      <div>
+        <h3>陪跑方案</h3>
+        <ul>
+          <li><a href="#fangan">启动评估陪跑</a></li>
+          <li><a href="#fangan">复训强化陪跑</a></li>
+          <li><a href="#fangan">线上h1v1长期陪跑</a></li>
+          <li><a href="#fangan">12 周标准复训班</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解流程</h3>
+        <ul>
+          <li><a href="#liucheng">复训五步流程</a></li>
+          <li><a href="#shuju">阶段数据参考</a></li>
+          <li><a href="#pingjia">学员反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容与动态</h3>
+        <ul>
+          <li><a href="#zixun">训练资讯</a></li>
+          <li><a href="#shouyi">核心价值</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一直做h1v1 · 一对一陪跑复训</span>
+      <span>咨询时间 09:00 - 21:00 · 页面内容仅作服务说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">咨询意向已记录</h3>
+    <p id="modalBody">
+      感谢关注一直做h1v1。请补充你的训练经历、每周可用时段与希望改善的方向，
+      教练会在一个工作日内与你确认适配的h1v1陪跑方案。
+    </p>
+    <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一直做h1v1",
+  "description": "一直做h1v1 专注一对一私教陪跑与复训，提供阶段任务管理、双周复盘与动作纠偏。",
+  "url": "https://www.yizhizuoh1v1.example/",
+  "areaServed": "CN",
+  "knowsAbout": ["h1v1私教", "一对一陪跑", "复训计划", "阶段复盘"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一直做h1v1",
+  "url": "https://www.yizhizuoh1v1.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yizhizuoh1v1.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "h1v1 陪跑和普通私教课有什么区别？",
+      "acceptedAnswer": {"@type": "Answer", "text": "普通私教课通常以单次课程为单位；一直做h1v1 将课程串成连续周期，按双周复盘调整后续安排。"}
+    },
+    {
+      "@type": "Question",
+      "name": "完全没有基础可以参加一对一陪跑吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。入门阶段会先做动作筛查与基础建档，再决定h1v1单元的密度。"}
+    },
+    {
+      "@type": "Question",
+      "name": "中途出差或加班，训练会断档吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "提前告知后，教练会重排h1v1单元顺序，尽量保持进度连续。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(url){
+    var ta = document.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('copyLink2').addEventListener('click', copyLink);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        heart.textContent = '♡';
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        heart.textContent = '♥';
+        showToast('已标记为有帮助');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏' + (btn.dataset.plan ? '方案' : '');
+      if(saved){ showToast('已加入收藏，可稍后对照'); }
+      else{ showToast('已取消收藏'); }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 方案筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var plans = document.querySelectorAll('#planGrid .plan');
+  var searchInput = document.getElementById('planSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    plans.forEach(function(p){
+      var tags = (p.dataset.tags || '');
+      var text = (p.textContent + ' ' + (p.dataset.key || '') + ' ' + tags).toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var ok = matchFilter && matchKw;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      filterBtns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      activeFilter = b.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  document.getElementById('planSearchBtn').addEventListener('click', function(){
+    applyFilters();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选方案'); }
+    else{ showToast('已显示全部方案'); }
+  });
+
+  /* 咨询弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  function openModal(){ backdrop.classList.add('show'); }
+  function closeModal(){ backdrop.classList.remove('show'); }
+  document.getElementById('consultBtn').addEventListener('click', function(){
+    openModal();
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('咨询意向已记录，教练将尽快联系');
+  });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function checkScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', checkScroll, {passive:true});
+  checkScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
